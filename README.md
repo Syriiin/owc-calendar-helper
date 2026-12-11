@@ -34,6 +34,7 @@ protip: right click .ics -> "Save link as..."
 ### [2026](./calendars/2026/)
 
 - [Finals.ics](https://raw.githubusercontent.com/Syriiin/owc-calendar-helper/refs/heads/master/calendars/2026/Finals.ics)
+- [Grand_Finals.ics](https://raw.githubusercontent.com/Syriiin/owc-calendar-helper/refs/heads/master/calendars/2026/Grand_Finals.ics)
 - [Group_stage_-_Week_1.ics](https://raw.githubusercontent.com/Syriiin/owc-calendar-helper/refs/heads/master/calendars/2026/Group_stage_-_Week_1.ics)
 - [Group_stage_-_Week_2.ics](https://raw.githubusercontent.com/Syriiin/owc-calendar-helper/refs/heads/master/calendars/2026/Group_stage_-_Week_2.ics)
 - [Quarterfinals.ics](https://raw.githubusercontent.com/Syriiin/owc-calendar-helper/refs/heads/master/calendars/2026/Quarterfinals.ics)
